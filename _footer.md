@@ -6,3 +6,5 @@
 1. Jahanel Rivera Barboza
 
 1. Karolina Montenegro Guzmán
+
+1. Arturo Campos Bogantes
