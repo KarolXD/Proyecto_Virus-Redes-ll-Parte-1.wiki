@@ -30,7 +30,7 @@ revisiones se pueden programar para un día y hora especifica.
 
 El sistema antivirus se debe desarrollar usando Python y debe contar con los siguientes
 elementos:
-Servidor: El servidor cuenta con la base de datos con las firmas de archivos registrados como
+* Servidor: El servidor cuenta con la base de datos con las firmas de archivos registrados como
 peligrosos, y se mantiene esperando por peticiones. Se utilizará MD5 para calcular la firma
 de los archivos. Además, mantiene una base de datos con el registro de los clientes activos y
 los archivos que ha detectado cada uno de los clientes como peligrosos. El servidor funciona
