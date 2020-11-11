@@ -1,6 +1,9 @@
 Lado Servidor
+
+De este lado se iniciara el servidor para poder realizar la comunicación con la parte cliente por medio de sockets para la transferencia de archivos con tan solo estripar el botón se iniciara el servidor, como se ve en la figura 1.
+
 Figura 1
-De este lado se iniciara el servidor para poder realizar la comunicación con la parte cliente por medio de sockets para la transferencia de archivos con tan solo estripar el botón se iniciara el servidor.
+![](https://github.com/KarolXD/Proyecto_Virus-Redes-ll-Parte-1/blob/main/Redes2/Fotos/Imagen1.PNG)
 
 Lado Cliente
 en este lado el usuario tendrá 2 opciones como se muestra en la figura 2 que seria registrarse o iniciar sesión, 
