@@ -27,3 +27,8 @@ Figura 4
 ![](https://github.com/KarolXD/Proyecto_Virus-Redes-ll-Parte-1/blob/main/Redes2/Fotos/Imagen4.PNG)
 
 Una vez dentro el sistema empezara a funcionar y a analizar todas las carpetas y archivos para ver si hay alguno malicioso.
+También podrá hacer un escaneo diario, semanal o mensual como se ve en la figura 5.
+
+Figura 5.
+
+![](https://github.com/KarolXD/Proyecto_Virus-Redes-ll-Parte-1/blob/main/Redes2/Fotos/Imagen5.PNG)
