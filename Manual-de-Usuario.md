@@ -29,6 +29,13 @@ Figura 4
 Una vez dentro el sistema empezara a funcionar y a analizar todas las carpetas y archivos para ver si hay alguno malicioso.
 También podrá hacer un escaneo diario, semanal o mensual como se ve en la figura 5.
 
+Si escoge diariamente se hará un escaneo todos los días.
+Si escoge Semanal se hará un escaneo a la semana.
+Si escoge Mensual se hace un escaneo una vez al mes.
+
+Cabe recalcar que estas 2 ultimas el usuario tiene que especificar la hora y fecha que quier el escaneo.
+
+
 Figura 5.
 
 ![](https://github.com/KarolXD/Proyecto_Virus-Redes-ll-Parte-1/blob/main/Redes2/Fotos/Imagen5.PNG)
