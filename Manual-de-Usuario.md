@@ -35,6 +35,7 @@ Si escoge Mensual se hace un escaneo una vez al mes.
 
 Cabe recalcar que estas 2 ultimas el usuario tiene que especificar la hora y fecha que quier el escaneo.
 
+Tambien se le puede hacer un escaneo total al disco C o a una carpeta en especifico.
 
 Figura 5.
 
